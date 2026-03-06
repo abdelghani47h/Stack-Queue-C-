@@ -1,4 +1,4 @@
-# Project 10 – Stack & Queue OOP
+# Stack & Queue OOP
 📦 Custom Stack & Queue built from scratch using Doubly Linked List in C++
 
 ## Overview
